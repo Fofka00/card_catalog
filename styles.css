@@ -65,10 +65,13 @@ p{
   display: flex;
   align-items: center;
   color: #bdbdbd;
+  z-index: 7;
 }
 
 .catalog__search {
   max-width: 100%;
+  position: relative;
+  z-index: 6;
   height: 44px;
   border: 1.5px solid #bdbdbd;
   border-radius: 6px;
@@ -131,6 +134,20 @@ p{
   gap: 30px;
 }
 
+.imgGroup{
+  position: absolute;
+  right: 0px;
+  top: 70px;
+  z-index: 5;
+}
+
+.imgShapes{
+  position: absolute;
+  top: 690px;
+  left: 60px;
+  z-index: 5;
+}
+
 .card {
   max-width: 390px;
   height: 438px;
@@ -141,6 +158,8 @@ p{
   flex-direction: column;
   overflow: hidden;
   margin: auto;
+  position: relative;
+  z-index: 7;
 }
 
 .card__image {
@@ -264,6 +283,12 @@ footer {
     grid-template-columns: 1fr;
   }
   br {
+    display: none;
+  }
+  .imgGroup{
+    display: none;
+  }
+  .imgShapes{
     display: none;
   }
 }
