@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Каталог курсов</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="catalog">
+    <header class="catalog__header">
+      <h1 class="catalog__title">Enjoy your studying!</h1>
+      <h2>Our online courses</h2>
+      <div class="catalog__filters">
+        <div class="catalog__categories"></div>
+        <div class="search-wrapper">
+          <input type="text" class="catalog__search" placeholder="Search course..." />
+          <span class="search-icon">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                  <circle cx="10" cy="10" r="8" stroke="#BDBDBD" stroke-width="2"/>
+                  <line x1="16" y1="16" x2="21" y2="21" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </div>
+      </div>
+    </header>
+    <main class="catalog__cards"></main>
+    <footer class="catalog__footer">
+      <button class="load-more">
+        <span class="load-more__icon">
+          <img src="images/Vector (2).svg" alt="Обновить" width="28" height="28">
+        </span>
+        <span class="load-more__text">Load more</span>
+      </button>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
